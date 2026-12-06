@@ -1,0 +1,52 @@
+# headsup: Tilt & Guess
+
+> headsup: Tilt & Guess is an offline, ad-free forehead word-guessing party game for iPhone. Hold your phone to your forehead while friends give clues, tilt down for correct or up to skip, with 26 built-in decks (14 general decks + 12 regional slang decks), custom deck builder, and 18 languages.
+
+## Overview
+
+- **App Name**: headsup: Tilt & Guess (headsup 聚会猜词)
+- **Category**: Game
+- **Platforms**: iOS
+- **Pricing**: Free to download
+- **Official Website**: https://headsup.keepsub.com/
+- **App Store**: https://apps.apple.com/app/id6838301323
+- **Support Contact**: support@keepsub.com
+- **Publisher**: KeepSub
+
+## Key Features
+
+- Forehead word-guessing party game with tilt controls or on-screen buttons
+- 26 built-in offline decks: 14 general decks (40 cards each) + 12 regional slang decks (30 cards each)
+- Regional slang decks for New York, Los Angeles, UK, Japan, Korea, China, France, Germany, Italy, Brazil, Spain/LatAm, and Southeast Asia
+- Custom deck creator, 30/60/90-second rounds, large high-contrast cards
+- Free to download, completely offline, no ads, 18 languages
+
+## Frequently Asked Questions
+
+### Can headsup: Tilt & Guess be played completely offline without ads?
+Yes. All 26 built-in decks and custom decks work 100% offline with no ads and no account required.
+
+### How many word decks are included in headsup?
+Version 1.3 includes 26 built-in decks: 14 general decks with 40 cards each and 12 regional slang decks with 30 cards each, plus a custom deck creator.
+
+### Can you play without tilting the phone?
+Yes. You can tilt down to score and tilt up to pass, or switch to on-screen tap buttons at any time.
+
+## Official Pages
+
+- [Home (English)](https://headsup.keepsub.com/)
+- [主页 (中文)](https://headsup.keepsub.com/index_zh.html)
+- [Support](https://headsup.keepsub.com/support.html)
+- [Privacy Policy](https://headsup.keepsub.com/privacy.html)
+- [Terms of Service](https://headsup.keepsub.com/terms.html)
+- [App Store](https://apps.apple.com/app/id6838301323)
+
+## More Apps & Sites by KeepSub
+
+- [DualShot](https://dualshot.keepsub.com/) — Front and back dual-camera video & photo recorder (iOS & Android)
+- [TimeCube](https://timecube.keepsub.com/) — Gamified Pomodoro focus timer, habit tracker & collectible cards (iOS, iPad, Apple Watch)
+- [Dice Math 3D](https://dicemath.keepsub.com/) — 3D tabletop dice arithmetic practice for Grades 1–9 (iOS, iPad, Apple Watch)
+- [headsup: Tilt & Guess](https://headsup.keepsub.com/) — Offline forehead word-guessing party game with 26 decks (iOS)
+- [Lumina](https://lumina.keepsub.com/) — 9 offline pixel-art arcade & puzzle games in one app (iOS & iPad)
+- [Tithe of Ash](https://titheofash.keepsub.com/) — Offline gothic pixel-art action RPG (iOS & iPad)
+- [AI 创业雷达 (FounderRadar)](https://aihot.keepsub.com/) — Curated daily AI & indie founder intelligence
